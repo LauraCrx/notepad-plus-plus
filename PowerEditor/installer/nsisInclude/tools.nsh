@@ -30,7 +30,7 @@ Function LaunchNpp
   ; If npp is not available even after 5 seconds, exit without showing change.log
 
   ${ForEach} $R1 1 5 + 1				; Loop to find opened Npp instance
-	System::Call 'kernel32::OpenMutex(i 0x100000, b 0, t "nppInstance") i .R0'
+	System::Call 'kernel32::OpenMutex(i 0x100000, b 0, t "RamdiskNotesIntance") i .R0'
 	IntCmp $R0 0 NotYetExecuted
 		System::Call 'kernel32::CloseHandle(i $R0)'
 		Exec '"$INSTDIR\notepad++.exe" "$INSTDIR\change.log" '
@@ -49,7 +49,7 @@ FunctionEnd
 !macro CheckIfRunning un
 	Function ${un}CheckIfRunning
 		Check:
-		System::Call 'kernel32::OpenMutex(i 0x100000, b 0, t "nppInstance") i .R0'
+		System::Call 'kernel32::OpenMutex(i 0x100000, b 0, t "RamdiskNotesIntance") i .R0'
 		
 		IntCmp $R0 0 NotRunning
 			StrCpy $runningNppDetected "true"

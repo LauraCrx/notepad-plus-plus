@@ -4,10 +4,10 @@
 <assemblyIdentity
     version="1.0.0.0"
     processorArchitecture="*"
-    name="Notepad++"
+    name="Ramdisk Notes"
     type="win32"
 />
-<description>Notepad++</description>
+<description>Ramdisk Notes</description>
 <dependency>
     <dependentAssembly>
         <assemblyIdentity

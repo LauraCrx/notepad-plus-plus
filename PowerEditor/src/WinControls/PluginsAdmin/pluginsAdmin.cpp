@@ -355,8 +355,8 @@ bool PluginsAdminDlg::exitToInstallRemovePlugins(Operation op, const vector<Plug
 	NativeLangSpeaker *pNativeSpeaker = nppParameters.getNativeLangSpeaker();
 	auto res = pNativeSpeaker->messageBox("ExitToUpdatePlugins",
 		_hSelf,
-		L"If you click YES, you will quit Notepad++ to continue the operations.\nNotepad++ will be restarted after all the operations are terminated.\nContinue?",
-		L"Notepad++ is about to exit",
+		L"If you click YES, you will quit Ramdisk Notes to continue the operations.\nRamdisk Notes will be restarted after all the operations are terminated.\nContinue?",
+		L"Ramdisk Notes is about to exit",
 		MB_YESNO | MB_APPLMODAL);
 
 	if (res == IDYES)
@@ -437,8 +437,8 @@ bool PluginsAdminDlg::exitToDeactivateActivatePlugins(Operation op, const vector
 	NativeLangSpeaker* pNativeSpeaker = nppParameters.getNativeLangSpeaker();
 	auto res = pNativeSpeaker->messageBox("ExitToUpdatePlugins",
 		_hSelf,
-		L"If you click YES, you will quit Notepad++ to continue the operations.\nNotepad++ will be restarted after all the operations are terminated.\nContinue?",
-		L"Notepad++ is about to exit",
+		L"If you click YES, you will quit Ramdisk Notes to continue the operations.\nRamdisk Notes will be restarted after all the operations are terminated.\nContinue?",
+		L"Ramdisk Notes is about to exit",
 		MB_YESNO | MB_APPLMODAL);
 
 	if (res == IDYES)
