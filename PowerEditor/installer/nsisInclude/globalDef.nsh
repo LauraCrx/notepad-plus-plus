@@ -16,7 +16,7 @@
 
 
 ; Define the application name
-!define APPNAME "Notepad++"
+!define APPNAME "Notepad++ TESSSST"
 
 ; ------------------------------------------------------------------------
 ; Get Notepad++ version from the notepad++ binary
